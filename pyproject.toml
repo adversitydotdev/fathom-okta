@@ -1,6 +1,6 @@
 [project]
 name = "ogrl-okta"
-version = "0.1.4"
+version = "0.1.5"
 description = "Okta integration for OGRL (RFC 0005): users, MFA factors, admin roles, and groups."
 license = "Apache-2.0"
 requires-python = ">=3.12"
