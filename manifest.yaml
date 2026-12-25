@@ -4,6 +4,7 @@ version: 0.1.5
 protocol: 1
 publisher: adversity.dev
 description: Workforce users with their MFA factors and admin roles, and groups with members, from Okta.
+library: ">=0.3.0"  # ogrl-library versions whose ids the templates use (RFC 0005 section 3)
 runtime:
   kind: python
   entrypoint: okta_integration:app.run
